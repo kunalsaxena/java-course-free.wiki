@@ -1,6 +1,5 @@
 # Java Course Plan
 
-
 ## Pre-Requisite 
 	- Setup Java JDK, IDE
 
@@ -10,12 +9,16 @@
 	- Data types
 	- Variables - names and conventions and types
 	- keywords
+	- Access modifier and types
 	- Operators
 	- Method skeleton
 	- Class
 	- Object
 	- Constructor and new object
 	- String
+
+## Bonus Topic #1 - Best Practice
+	- For class structure and arrangement
 
 ## Basic	
 	- OOPS
@@ -36,7 +39,7 @@
 	- Typecasting
 	
 	
-## Special Segment - Useful tools
+## Bonus topic #2 - Useful tools
 	- Maven and import libraries	
 
 ## Moderate
@@ -49,6 +52,8 @@
 	- Generics
 	- Date Manipulation
 
+## Bonus Topic #3 - Logging
+	- Adding log to Java application
 
 ## Advance
 	- Networking
